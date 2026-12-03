@@ -255,8 +255,8 @@
     "estrategia": "ORB_SIM",
     "cuenta": "25k",
     "capital_inicial": 25000,
-    "capital": 25696.1,
-    "ganancia_total": 696.1,
+    "capital": 25808.05,
+    "ganancia_total": 808.05,
     "ganancia_por_dia": {
       "2026-07-30": 220.7,
       "2026-08-05": 103.2,
@@ -269,7 +269,8 @@
       "2026-10-19": -26.8,
       "2026-11-09": 39.45,
       "2026-11-30": 19.45,
-      "2026-12-02": -129.3
+      "2026-12-02": -129.3,
+      "2026-12-03": 111.95
     },
     "trades": [
       {
@@ -427,6 +428,18 @@
         "ganancia_bruta": -126.5,
         "comision": 2.8,
         "capital": 25696.1
+      },
+      {
+        "dia": "2026-12-03",
+        "estrategia": "ORB",
+        "direccion": "LONG",
+        "resultado": "timeout",
+        "puntos": 23.75,
+        "contratos": 1,
+        "ganancia": 111.95,
+        "ganancia_bruta": 114.75,
+        "comision": 2.8,
+        "capital": 25808.05
       }
     ],
     "estado": "activa",
@@ -456,23 +469,13 @@
       19.0
     ],
     "obs_usados": [],
-    "posicion_abierta": {
-      "estrategia": "ORB",
-      "direccion": "LONG",
-      "entrada": 7396.75,
-      "sl": 7357.0,
-      "tp": 7436.5,
-      "contratos": 1,
-      "orb_size": 26.5,
-      "adx": 26.7,
-      "hora_entrada": 11
-    },
+    "posicion_abierta": null,
     "ya_opero_hoy": "2026-12-03",
     "peak_capital": 25868.7,
     "wins_seguidos": 0,
     "entradas_bloqueadas": "",
     "orb_size_dia": "2026-12-03",
-    "comisiones_acumuladas": -58.8
+    "comisiones_acumuladas": -61.6
   },
   "ICT_SIM": {
     "estrategia": "ICT_SIM",
