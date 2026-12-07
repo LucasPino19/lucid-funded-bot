@@ -445,7 +445,7 @@
     "estado": "activa",
     "razon_fin": "",
     "consecutivas_hoy": 0,
-    "ultimo_dia": "2026-12-03",
+    "ultimo_dia": "2026-12-07",
     "orb_sizes": [
       56.5,
       26.0,
@@ -469,8 +469,18 @@
       22.25
     ],
     "obs_usados": [],
-    "posicion_abierta": null,
-    "ya_opero_hoy": "2026-12-03",
+    "posicion_abierta": {
+      "estrategia": "ORB",
+      "direccion": "SHORT",
+      "entrada": 7233.5,
+      "sl": 7286.0,
+      "tp": 7181.0,
+      "contratos": 1,
+      "orb_size": 35.0,
+      "adx": 27.8,
+      "hora_entrada": 11
+    },
+    "ya_opero_hoy": "2026-12-07",
     "peak_capital": 25868.7,
     "wins_seguidos": 0,
     "entradas_bloqueadas": "",
