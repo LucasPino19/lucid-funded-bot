@@ -470,7 +470,7 @@
     ],
     "estado": "activa",
     "razon_fin": "",
-    "consecutivas_hoy": 1,
+    "consecutivas_hoy": 0,
     "ultimo_dia": "2026-12-08",
     "orb_sizes": [
       26.0,
