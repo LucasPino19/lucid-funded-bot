@@ -473,7 +473,6 @@
     "consecutivas_hoy": 0,
     "ultimo_dia": "2026-12-08",
     "orb_sizes": [
-      31.0,
       26.25,
       71.5,
       36.75,
@@ -492,7 +491,8 @@
       40.5,
       22.25,
       19.5,
-      24.75
+      24.75,
+      69.0
     ],
     "obs_usados": [],
     "posicion_abierta": null,
@@ -500,7 +500,7 @@
     "peak_capital": 25868.7,
     "wins_seguidos": 0,
     "entradas_bloqueadas": "",
-    "orb_size_dia": "2026-12-09",
+    "orb_size_dia": "2026-12-10",
     "comisiones_acumuladas": -67.2
   },
   "ICT_SIM": {
